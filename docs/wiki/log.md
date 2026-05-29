@@ -96,3 +96,11 @@ tags:
 - Added `tools/test-template-project.ps1` to verify template structure, skill paths, agent metadata counts, and startup-rule coverage.
 - Added `Template Project/FEATURE.md` and [[template-project]] to document the template as a durable project artifact.
 - Updated [[frontend-project-bootstrap]] and [[index]] to include the template workflow.
+
+## [2026-05-29] update | Repository publication
+
+- Created the private GitHub repository `AzamatRaimbekov/frontend-agents`.
+- Added `origin` pointing to `https://github.com/AzamatRaimbekov/frontend-agents.git`.
+- Published `master` with the initial project commit.
+- Could not create the GitLab repository because no GitLab CLI, token, credential helper entry, `.config` entry, or `.netrc` credential is available locally.
+- Added [[repository-publication]] to track remote publication status.

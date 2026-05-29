@@ -28,6 +28,7 @@ tags:
 - [[frontend-agent-plugin]] - Local frontend plugin and agent packaging workflow.
 - [[frontend-project-bootstrap]] - Installing project-local skills, agents, wiki startup, and frontend governance into new frontend projects.
 - [[project-documentation-wiki-skill]] - How the living documentation skill is configured and used.
+- [[repository-publication]] - Remote repository publication status for GitHub and GitLab.
 - [[template-project]] - Ready-to-copy frontend project starter with local skills, agents, `AGENTS.md`, and `AgentMD.md`.
 
 ## Concepts
