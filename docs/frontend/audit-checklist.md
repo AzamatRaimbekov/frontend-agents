@@ -5,6 +5,7 @@ Use this checklist before calling frontend work complete.
 ## Documentation
 
 - `docs/frontend/design-system.md` updated for new colors, fonts, spacing, radii, shadows, motion, or breakpoints.
+- `docs/frontend/design.md` updated for palette intent, token usage rules, platform/mobile notes, accessibility, and design governance when the design system changes.
 - `docs/frontend/components.md` updated for new, changed, deprecated, or removed components.
 - `docs/frontend/screens.md` updated for new or changed routes, pages, or major layouts.
 - `docs/frontend/ui-decisions.md` updated for meaningful visual or system decisions.

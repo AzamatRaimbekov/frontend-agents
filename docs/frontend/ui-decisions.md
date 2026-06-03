@@ -58,3 +58,16 @@ Rationale:
 
 - These are app-level recovery surfaces and should exist before new routes and network-dependent features are added.
 - Offline loss should be visible and blocking for network-dependent workflows, not a hidden fetch failure or blank state.
+
+## 2026-06-03: Add Design System Steward
+
+Decision:
+
+- Bundle `design-system-steward` with the local frontend plugin.
+- Maintain `docs/frontend/design.md` as the detailed design-system source of truth for palette intent, token usage, platform notes, accessibility, and governance.
+- Keep `design-system.md` as the compact token ledger and sync it with `design.md`.
+
+Rationale:
+
+- Frontend and mobile projects need more than token tables; future agents need to know why a palette exists, when to use it, and when to avoid it.
+- A durable `design.md` prevents one-off color, spacing, component, and platform decisions from drifting across screens.

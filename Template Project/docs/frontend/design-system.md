@@ -2,6 +2,8 @@
 
 This file records the frontend design tokens and visual rules for the project.
 Update it whenever colors, fonts, spacing, breakpoints, radius, shadows, or motion patterns change.
+For the full design-system narrative, palette intent, web/mobile platform rules,
+and governance workflow, use `design.md`.
 
 ## Visual Direction
 

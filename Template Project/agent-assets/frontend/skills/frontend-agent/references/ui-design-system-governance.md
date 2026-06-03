@@ -2,6 +2,9 @@
 
 This file records the frontend design tokens and visual rules for the project.
 Update it whenever colors, fonts, spacing, breakpoints, radius, shadows, or motion patterns change.
+For detailed design-system intent, color-palette usage rules, platform behavior,
+mobile notes, and governance, create or update `docs/frontend/design.md` through
+`agent-assets/frontend/skills/design-system-steward/SKILL.md`.
 
 ## Visual Direction
 

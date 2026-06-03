@@ -1,9 +1,10 @@
 ---
 type: decision
 status: current
-updated: 2026-05-28
+updated: 2026-06-03
 sources:
   - AGENTS.md
+  - agent-assets/superpowers/skills/test-driven-development/SKILL.md
 tags:
   - project-docs
   - wiki/decision
@@ -19,7 +20,9 @@ Every new task that changes source code or product behavior must follow a test-f
 ## Required Order
 
 1. Read the required project wiki context and relevant feature docs.
-2. Invoke the `superpowers:test-driven-development` skill for code-changing work.
+2. Invoke the local
+   `agent-assets/superpowers/skills/test-driven-development/SKILL.md` skill for
+   code-changing work.
 3. Write or update tests and explicit test cases first.
 4. Run the new targeted tests and confirm they fail for the expected reason.
 5. Implement the minimal production code needed to pass.

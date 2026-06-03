@@ -1,6 +1,6 @@
 ---
 name: frontend-agent
-description: Use when creating, editing, reviewing, planning, or refactoring frontend applications, React/Next.js apps, routes, modules, UI components, dashboards, pages, design-system docs, state/data flows, authentication boundaries, or frontend architecture. Applies to React 19, TypeScript, Vite/SPAs, Next.js App Router, TanStack Router, TanStack Query, Zustand, shadcn fallback components, project UI governance, and modular/FSD-like frontend structure.
+description: Use when creating, editing, reviewing, planning, or refactoring frontend applications, React/Next.js apps, routes, modules, UI components, dashboards, pages, design-system docs, state/data flows, authentication boundaries, or frontend architecture. Applies to React 19, TypeScript, Vite/SPAs, Next.js App Router, TanStack Router, TanStack Query, Zustand, shadcn fallback components, design-system-steward, project UI governance, and modular/FSD-like frontend structure.
 ---
 
 # Frontend Agent
@@ -16,9 +16,10 @@ For any real project task:
 1. Confirm the project has local `agent-assets/`. If this is a new/onboarded frontend project and the source `ai-tools` workspace is available, install the bundle with `powershell -NoProfile -ExecutionPolicy Bypass -File tools\install-agent-assets.ps1 -TargetProject <project-path>` from the source workspace before doing product work.
 2. Read `agent-assets/project-documentation-wiki/SKILL.md`, run `python agent-assets/project-documentation-wiki/scripts/init_project_wiki.py --project .`, then read `docs/wiki/index.md`, `docs/wiki/schema.md`, recent `docs/wiki/log.md`, and relevant feature docs.
 3. Read `agent-assets/frontend/skills/frontend-error-ux/SKILL.md` and immediately run its startup audit for a 404 page, error modal, crash fallback, and offline screen-blocking overlay.
-4. For UI work, read `agent-assets/frontend-design-plugin/skills/frontend-design/SKILL.md`, `agent-assets/frontend-design-plugin/skills/frontend-design/PROJECT_EXTENSION.md`, and `docs/frontend/README.md`, `design-system.md`, `components.md`, `screens.md`, `ui-decisions.md`, and `audit-checklist.md`.
-5. Inspect the existing stack before choosing tools: `package.json`, router files, app entry, `tsconfig`, lint/format config, existing UI components, and docs.
-6. Prefer the existing project stack unless the user explicitly asks for a new app or migration.
+4. For design-system, token, palette, theme, component, screen, or mobile UI governance work, read `agent-assets/frontend/skills/design-system-steward/SKILL.md` and ensure the project has a current `design.md`.
+5. For UI work, read `agent-assets/frontend-design-plugin/skills/frontend-design/SKILL.md`, `agent-assets/frontend-design-plugin/skills/frontend-design/PROJECT_EXTENSION.md`, `agent-assets/ui-ux-pro-max/SKILL.md`, and `docs/frontend/README.md`, `design.md`, `design-system.md`, `components.md`, `screens.md`, `ui-decisions.md`, and `audit-checklist.md`.
+6. Inspect the existing stack before choosing tools: `package.json`, router files, app entry, `tsconfig`, lint/format config, existing UI components, and docs.
+7. Prefer the existing project stack unless the user explicitly asks for a new app or migration.
 
 ## Reference Map
 
@@ -33,15 +34,19 @@ Load only the references needed for the task:
 - `references/ui-screens-governance.md`: screen and layout documentation rules.
 - `references/frontend-audit-checklist.md`: completion checklist for UI work.
 - `references/source-*.md`: provenance summaries for imported Notion, React, and Next.js source files.
+- `../design-system-steward/SKILL.md`: creation and auditing workflow for detailed web/mobile `design.md` design-system docs.
 - `../frontend-error-ux/SKILL.md`: startup and implementation rules for 404 pages, error modals, crash fallbacks, and offline blockers.
+- `../../../ui-ux-pro-max/SKILL.md`: imported UI/UX design intelligence, accessibility, product-style, typography, color, charts, and stack-specific UI guidance.
 
 ## Project-Local Skill Chain
 
 - Use `agent-assets/project-documentation-wiki/SKILL.md` first for project memory startup and documentation updates.
 - Use this `frontend-agent` skill as the router for frontend architecture, stack, UI governance, and verification.
 - Use `agent-assets/frontend/skills/frontend-error-ux/SKILL.md` immediately during frontend project initialization to check or create the 404 page, error modal, and offline screen blocker.
+- Use `agent-assets/frontend/skills/design-system-steward/SKILL.md` whenever design-system docs, color palettes, tokens, themes, components, visual governance, or mobile UI rules are created or changed.
 - Use `agent-assets/react-19-frontend-agent/skills/react-19-frontend-agent/SKILL.md` for React 19-specific implementation and its sub-skills for routing, React patterns, and Next.js App Router.
 - Use `agent-assets/frontend-design-plugin/skills/frontend-design/PROJECT_EXTENSION.md` for UI memory and design-system control.
+- Use `agent-assets/ui-ux-pro-max/SKILL.md` alongside `frontend-design` when UI work needs deeper UX checks, accessibility rules, responsive behavior, chart guidance, product-type matching, or stack-specific design recommendations.
 - Keep any new project-specific skills, agents, or rules under the current project's `agent-assets/` folder.
 
 ## Stack Rules
@@ -69,7 +74,7 @@ Load only the references needed for the task:
 - If no suitable project or skill component exists, use shadcn/ui as the fallback and follow the shadcn workflow: check installed components, read docs, respect aliases, use variants/composition, and document additions.
 - Custom generic UI markup is the last resort unless the task explicitly requires bespoke UI.
 - New reusable UI components must be added to frontend component docs.
-- New colors, fonts, spacing, radii, shadows, motion, or breakpoints must be added to frontend design-system docs.
+- New colors, fonts, spacing, radii, shadows, motion, themes, breakpoints, or mobile platform rules must be added to `design.md` and compact frontend design-system docs.
 - New routes/screens/layouts must be added to frontend screen docs.
 
 ## React Implementation Rules
@@ -101,7 +106,7 @@ Use `references/next-js-patterns.md` when the project is explicitly Next.js.
 4. Place data, state, and API concerns at the narrowest valid boundary.
 5. Reuse documented UI/components/tokens first; use shadcn only as fallback.
 6. Implement in small typed files with stable public APIs.
-7. Update wiki, frontend docs, and nearby `FEATURE.md` files for durable behavior/architecture/UI changes.
+7. Update wiki, `design.md`, frontend docs, and nearby `FEATURE.md` files for durable behavior/architecture/UI changes.
 8. Verify with typecheck/lint/tests and browser inspection for UI work when practical.
 
 ## Completion Checklist
@@ -112,5 +117,6 @@ Use `references/next-js-patterns.md` when the project is explicitly Next.js.
 - Router, server state, URL state, and client-only state follow the project standards.
 - Components are typed, focused, and split before they become broad.
 - Project UI docs are updated for UI/component/design-system/screen changes.
+- `design.md` exists and describes palette intent, token usage, platform behavior, and governance when design-system work was touched.
 - Next.js-specific guidance was applied only to explicit Next.js projects.
 - Verification was run or the limitation is stated clearly.

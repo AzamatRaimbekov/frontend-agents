@@ -6,6 +6,7 @@ frontend UI, layout, styling, components, pages, or visual behavior changes.
 ## Files
 
 - `design-system.md`: colors, typography, spacing, radius, shadows, motion, breakpoints, accessibility.
+- `design.md`: detailed design-system source of truth with palette intent, platform notes, governance, and web/mobile usage rules.
 - `components.md`: reusable UI component inventory and reuse rules.
 - `screens.md`: screens, routes, major layouts, and page-level UI ownership.
 - `ui-decisions.md`: dated UI and design-system decisions.
@@ -17,7 +18,7 @@ Before UI work:
 
 1. Read this folder.
 2. Inspect existing UI code and styles.
-3. Prefer documented tokens and components.
+3. Prefer documented tokens and components from `design.md` and `design-system.md`.
 4. Identify documentation updates that the change will require.
 
 After UI work:
